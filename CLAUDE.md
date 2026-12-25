@@ -19,7 +19,7 @@ spec prévoyait.
 ## Le serveur vit ailleurs
 
 Le service de rendez-vous est dans [linkpearl-sync-rendezvous](https://github.com/LinkPearl-Sync/linkpearl-sync-rendezvous),
-cloné à côté de celui-ci : `~/Projects/linkpearl-sync/plugin` et `~/Projects/linkpearl-sync/rendezvous`.
+cloné à côté de celui-ci : `~/Projects/LinkPearl-Sync/linkpearl-sync-plugin` et `~/Projects/LinkPearl-Sync/linkpearl-sync-rendezvous`.
 Il porte une copie littérale de six fichiers d'ici : `Core/Transport/Rendezvous/RendezvousWire.cs`,
 `Core/Transport/Rendezvous/ServiceConsensus.cs`, `Core/Transport/Rendezvous/RendezvousTicket.cs`,
 `Core/Transport/Rendezvous/RendezvousAddress.cs`, `Core/Abstractions/IClock.cs` et `Core/Safety/BanList.cs`.
@@ -36,7 +36,7 @@ l'implémentation qu'ils testent.
 ## Le site, et l'adresse que Dalamud interroge
 
 [linkpearl-sync.github.io](https://github.com/LinkPearl-Sync/linkpearl-sync.github.io), cloné dans
-`~/Projects/linkpearl-sync/site`, sert la page de présentation et `https://linkpearl-sync.github.io/repo.json`,
+`~/Projects/LinkPearl-Sync/linkpearl-sync.github.io`, sert la page de présentation et `https://linkpearl-sync.github.io/repo.json`,
 l'adresse donnée aux joueurs. Le `repo.json` d'ici reste celui qui fait foi : la publication
 l'écrit, puis relance le site qui en reprend une copie. Ne jamais le supprimer ni le déplacer :
 les premiers joueurs ont l'ancienne adresse `raw.githubusercontent.com` dans leur Dalamud.
