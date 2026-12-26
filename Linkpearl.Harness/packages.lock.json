@@ -4,9 +4,9 @@
     "net10.0": {
       "LiteNetLib": {
         "type": "Direct",
-        "requested": "[2.1.4, )",
-        "resolved": "2.1.4",
-        "contentHash": "KWlxvMw3Urpqj9joD96LRiK+LC62pQNs/zkXRJc+rHnxgkGp+vV703xzDrxRmv+V1YhCFfIGzs5nrVWtREIlyA=="
+        "requested": "[2.1.6, )",
+        "resolved": "2.1.6",
+        "contentHash": "KkNjmcjI9xFqr2w+nnJ0VwQ5+zuOU3Usg5+h28dmhQRTlnBqDRN31Na1etOeMn6awZ365/uTzwZZeNu3+4Ixdw=="
       }
     }
   }
